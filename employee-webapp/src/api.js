@@ -1,1 +1,1 @@
-export const API_URL = process.env.REACT_APP_API_URL || '/employee';
+export const API_URL ='https://employee-crud-api-qh8q.onrender.com/employee';
